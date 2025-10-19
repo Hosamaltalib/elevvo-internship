@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Landing Page</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <a class="navbar-brand" href="#">TechProduct</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+   <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero" class="jumbotron text-center" style="background-color: rgba(0, 123, 255, 0.7); color: white; padding: 100px 20px;">
+        <h1 class="display-4">Unlock Your Potential With Our Product</h1>
+        <p class="lead">The ultimate solution to manage your tasks and boost your productivity.</p>
+        <a href="#pricing" class="btn btn-primary btn-lg mt-3" 
+   style="background-color: white; color:white; border: 2px solid white; box-shadow: none;">Get Started</a>
+
+    </header>
+    
+    
+
+    <div class="container">
+        <section id="features" class="py-5">
+            <h2 class="text-center mb-5">Why Choose Our Product?</h2>
+            <div class="row text-center">
+           <div class="col-md-4">
+      <div class="card shadow-sm">
+                        <div class="card-body">
+            <i class="fas fa-cogs fa-3x text-primary mb-3"></i>
+            <h5 class="card-title">Easy to Use</h5>
+                            <p class="card-text">A simple and clear interface that lets you get started in minutes.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <i class="fas fa-cloud-upload-alt fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Cloud Storage</h5>
+                            <p class="card-text">Your data is secure and accessible from anywhere, anytime.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <i class="fas fa-users fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">Full Support</h5>
+                            <p class="card-text">A support team ready to help you around the clock.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="py-5 bg-light">
+            <h2 class="text-center mb-5">Pricing Plans</h2>
+            <div class="row">
+                <div class="col-lg-4">
+      <div class="card mb-5 mb-lg-0 text-center">
+                        <div class="card-body">
+                            <h5 class="card-title text-muted text-uppercase">Free</h5>
+      <h6 class="card-price">$0<span class="period">/month</span></h6>
+         <hr>
+                            <ul class="fa-ul">
+              <li><span class="fa-li"><i class="fas fa-check"></i></span>Single User</li>
+             <li><span class="fa-li"><i class="fas fa-check"></i></span>5GB Storage</li>
+                     <li class="text-muted"><span class="fa-li"><i class="fas fa-times"></i></span>Limited Support</li>
+                            </ul>
+          <a href="#" class="btn btn-block btn-primary text-uppercase">Sign Up</a>
+              </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+           <div class="card mb-5 mb-lg-0 text-center shadow">
+            <div class="card-body">
+              <h5 class="card-title text-muted text-uppercase">Pro</h5>
+                   <h6 class="card-price">$9<span class="period">/month</span></h6>
+                            <hr>
+                    <ul class="fa-ul">
+                                <li><span class="fa-li"><i class="fas fa-check"></i></span>5 Users</li>
+            <li><span class="fa-li"><i class="fas fa-check"></i></span>50GB Storage</li>
+                                <li><span class="fa-li"><i class="fas fa-check"></i></span>Full Support</li>
+            </ul>
+                            <a href="#" class="btn btn-block btn-primary text-uppercase">Sign Up</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title text-muted text-uppercase">Enterprise</h5>
+                            <h6 class="card-price">$29<span class="period">/month</span></h6>
+                            <hr>
+                             <ul class="fa-ul">
+       <li><span class="fa-li"><i class="fas fa-check"></i></span>Unlimited Users</li>
+                      <li><span class="fa-li"><i class="fas fa-check"></i></span>200GB Storage</li>
+                    <li><span class="fa-li"><i class="fas fa-check"></i></span>Priority Support</li>
+                            </ul>
+                  <a href="#" class="btn btn-block btn-primary text-uppercase">Sign Up</a>
+                  </div>
+                    </div>
+           </div>
+       </div>
+        </section>
+
+    </div>
+
+    <footer id="contact" class="py-4 bg-dark text-white text-center">
+        <p>&copy; 2025 All Rights Reserved</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
